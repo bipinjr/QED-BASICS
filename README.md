@@ -6,7 +6,7 @@ The goal of this project is to make English learning feel simple, guided, and be
 
 ---
 
-## About This Project
+## Current Progressed Features 
 
 This application is designed as a prototype for learning English through Kannada. It currently includes:
 
@@ -54,7 +54,7 @@ Go to the GitHub repository of this project and copy the repository URL.
 It usually looks like this:
 
 ```bash
-https://github.com/your-username/your-repository-name.git
+https://github.com/bipinjr/QED-BASICS.git
 ```
 
 ### Step 2: Open Terminal
